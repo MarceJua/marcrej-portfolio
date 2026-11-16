@@ -24,8 +24,8 @@ export default function Portfolio() {
             Marcelo Juárez
           </h1>
           <p className="text-[#DAD7CD] text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto mb-10">
-            On my way to becoming a Full-stack Developer. <br/>
-            <span className="text-[#A3B18A] font-medium">Passionate about Cloud Computing & clean code.</span>
+            Desarrollador Full Stack. <br/>
+            <span className="text-[#A3B18A] font-medium">Diseño, automatización y despliegue de soluciones digitales en la nube.</span>
           </p>
 
           <div className="flex flex-col items-center gap-2 mb-10">
@@ -37,7 +37,7 @@ export default function Portfolio() {
             >
               View my CV <span aria-hidden="true"></span>
             </a>
-            <span className="text-xs font-medium text-[#A3B18A]">Updated September 2026</span>
+            <span className="text-xs font-medium text-[#A3B18A]">Actualizado en Noviembre 2026</span>
           </div>
           
           {/* TERMINAL CI/CD */}
@@ -70,37 +70,37 @@ export default function Portfolio() {
                 
                 {/* Backend & Cloud */}
                 <div className="p-10 flex flex-col items-center text-center">
-                  <h3 className="text-xl font-black mb-4 text-[#344E41]">Backend & Cloud</h3>
-                  <p className="text-[#344E41]/70 mb-6 text-sm font-light">Lógica de servidor, APIs y bases de datos.</p>
+                  <h3 className="text-xl font-black mb-4 text-[#344E41]">Backend & Bases de Datos</h3>
+                  <p className="text-[#344E41]/70 mb-6 text-sm font-light">Lógica de servidor, APIs REST y persistencia de datos.</p>
                   <ul className="space-y-2 text-[#344E41] font-medium text-sm">
-                    <li>Python (Flask / Django)</li>
-                    <li>Go</li>
-                    <li>SQL (PostgreSQL) & MongoDB</li>
-                    <li>AWS Cloud Foundations</li>
+                    <li>Node.js (Express) & TypeScript</li>
+                    <li>Python (Flask / Django) & Go</li>
+                    <li>SQL (PostgreSQL, SQL Server, MySQL)</li>
+                    <li>MongoDB & ChromaDB (RAG)</li>
                   </ul>
                 </div>
 
                 {/* Frontend Dev */}
                 <div className="p-10 flex flex-col items-center text-center">
-                  <h3 className="text-xl font-black mb-4 text-[#344E41]">Frontend Dev</h3>
-                  <p className="text-[#344E41]/70 mb-6 text-sm font-light">Interfaces modernas, dinámicas y accesibles.</p>
+                  <h3 className="text-xl font-black mb-4 text-[#344E41]">Desarrollo Frontend</h3>
+                  <p className="text-[#344E41]/70 mb-6 text-sm font-light">Interfaces modernas, dinámicas y responsivas.</p>
                   <ul className="space-y-2 text-[#344E41] font-medium text-sm">
                     <li>React & Next.js</li>
-                    <li>JavaScript / TypeScript</li>
+                    <li>JavaScript (ES6+) / TypeScript</li>
                     <li>Tailwind CSS</li>
                     <li>HTML5 & CSS3</li>
                   </ul>
                 </div>
 
-                {/* Infra & Engineering (Aquí entra tu VPS) */}
+                {/* Infra & Engineering */}
                 <div className="p-10 flex flex-col items-center text-center">
-                  <h3 className="text-xl font-black mb-4 text-[#344E41]">Infra & Engineering</h3>
-                  <p className="text-[#344E41]/70 mb-6 text-sm font-light">Despliegue, seguridad y arquitectura interna.</p>
+                  <h3 className="text-xl font-black mb-4 text-[#344E41]">Cloud & Infraestructura</h3>
+                  <p className="text-[#344E41]/70 mb-6 text-sm font-light">Contenerización, seguridad y despliegue continuo.</p>
                   <ul className="space-y-2 text-[#344E41] font-medium text-sm">
-                    <li>Ubuntu Droplet (VPS)</li>
-                    <li>Nginx & SSL Certs</li>
-                    <li>UFW & Basic Security</li>
-                    <li>Git / GitHub CI-CD</li>
+                    <li>Docker & Docker Compose</li>
+                    <li>Microsoft Azure, AWS & GCP</li>
+                    <li>Linux (Ubuntu), Nginx & SSL</li>
+                    <li>Git, GitHub Actions & Terraform (IaC)</li>
                   </ul>
                 </div>
 
@@ -118,17 +118,29 @@ export default function Portfolio() {
             </div>
             
             <div className="space-y-6">
-               <TimelineItem 
-                title="Systems Engineering Degree (8th Semester)" 
+              <TimelineItem 
+                title="Post Deployment Analyst (Sistemas Empresariales)" 
+                entity="VIVO Consulting" 
+                date="Agosto 2026 - Presente" 
+                icon="💼" 
+              />
+              <TimelineItem 
+                title="Ingeniería en Ciencias y Sistemas (8vo Semestre)" 
                 entity="Universidad de San Carlos de Guatemala (USAC)" 
-                date="Present" 
+                date="2023 - Presente" 
                 icon="🎓" 
               />
               <TimelineItem 
-                title="Full Stack Fundamentals & React" 
+                title="Especialización Full Stack, API Design & React" 
                 entity="Frontend Masters" 
                 date="2026" 
                 icon="💻" 
+              />
+              <TimelineItem 
+                title="Desarrollo con IA Generativa & Oracle Cloud (OCI)" 
+                entity="Alura Latam / Oracle ONE" 
+                date="2026" 
+                icon="🤖" 
               />
               <TimelineItem 
                 title="SQL Associate Certification" 
@@ -159,7 +171,7 @@ export default function Portfolio() {
               {/* 1. SaludPlus (Dark Green) */}
               <ProjectCard 
                 title="SaludPlus" 
-                tech="JavaScript, Full-stack" 
+                tech="React, Node.js, PostgreSQL, Azure & Terraform" 
                 repoUrl="https://github.com/MarceJua/AYD1-Fase1S2026_SeccionB_G2" 
                 demoUrl="https://saludplus360.tech"
                 bgClass="bg-[#344E41]" 
@@ -206,7 +218,7 @@ export default function Portfolio() {
               {/* 6. Pizza Order App (Light Green) */}
               <ProjectCard 
                 title="Pizza Order App" 
-                tech="JavaScript, Frontend" 
+                tech="React, TypeScript, TanStack Query & Vitest"
                 repoUrl="https://github.com/MarceJua/pizza-order-app" 
                 bgClass="bg-[#A3B18A]" 
                 textClass="text-[#344E41]" 
@@ -233,7 +245,7 @@ export default function Portfolio() {
               {/* 9. Sanitas Innova AI – Agente Corporativo RAG en Producción (Dark Green) */}
                 <ProjectCard 
                   title="Sanitas Innova AI" 
-                  tech="Python, RAG, LangChain" 
+                  tech="Python, LangChain, ChromaDB, Docker & GCP"
                   repoUrl="https://github.com/MarceJua/alura-agente-ia"
                   bgClass="bg-[#344E41]" 
                   textClass="text-[#F2F2E2]" 
@@ -284,7 +296,7 @@ export default function Portfolio() {
               >
                 Open CV PDF <span aria-hidden="true">↗</span>
               </a>
-              <span className="text-xs text-[#A3B18A]">Updated September 2026</span>
+              <span className="text-xs text-[#A3B18A]">Actualizado en Noviembre 2026</span>
             </div>
 
             <h3 className="text-xl font-bold mb-6">Let's connect!</h3>
