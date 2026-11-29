@@ -74,7 +74,7 @@ export default function Portfolio() {
                   <p className="text-[#344E41]/70 mb-6 text-sm font-light">Lógica de servidor, APIs REST y persistencia de datos.</p>
                   <ul className="space-y-2 text-[#344E41] font-medium text-sm">
                     <li>Node.js (Express) & TypeScript</li>
-                    <li>Python (Flask / Django) & Go</li>
+                    <li>Python (FastAPI / Flask / Django) & Go</li>
                     <li>SQL (PostgreSQL, SQL Server, MySQL)</li>
                     <li>MongoDB & ChromaDB (RAG)</li>
                   </ul>
@@ -168,7 +168,7 @@ export default function Portfolio() {
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               
-              {/* 1. SaludPlus (Dark Green) */}
+              {/* --- FILA 1: Verde Oscuro | Verde Claro | Beige (Todos con Demo en vivo) --- */}
               <ProjectCard 
                 title="SaludPlus" 
                 tech="React, Node.js, PostgreSQL, Azure & Terraform" 
@@ -178,44 +178,50 @@ export default function Portfolio() {
                 textClass="text-[#F2F2E2]" 
               />
 
-              {/* 2. Habit Tracker API (Light Green) */}
+              <ProjectCard 
+                title="INE-DataHub" 
+                tech="React, TypeScript, FastAPI, PostgreSQL, D3.js & Gemini AI" 
+                repoUrl="https://github.com/MarceJua/ine_datahub" 
+                demoUrl="https://ine-datahub.vercel.app"
+                bgClass="bg-[#A3B18A]" 
+                textClass="text-[#344E41]" 
+              />
+
               <ProjectCard 
                 title="Habit Tracker API" 
                 tech="TypeScript, Node.js, Backend" 
                 repoUrl="https://github.com/MarceJua/API_Design" 
                 demoUrl="https://api-design-habbit.onrender.com/health"
-                bgClass="bg-[#A3B18A]" 
+                bgClass="bg-[#DAD7CD]" 
                 textClass="text-[#344E41]" 
               />
 
-              {/* 3. Cloud Native Quiniela (Beige) */}
+              {/* --- FILA 2: Beige | Verde Oscuro | Verde Claro --- */}
+              <ProjectCard 
+                title="Sanitas Innova AI" 
+                tech="Python, LangChain, ChromaDB, Docker & GCP"
+                repoUrl="https://github.com/MarceJua/alura-agente-ia"
+                bgClass="bg-[#DAD7CD]" 
+                textClass="text-[#344E41]" 
+              />
+
               <ProjectCard 
                 title="Cloud Native Quiniela" 
                 tech="Kubernetes, Go, Rust, RabbitMQ" 
                 repoUrl="https://github.com/MarceJua/202010367_LAB_P2_SO1_VacJun2026" 
-                bgClass="bg-[#DAD7CD]" 
-                textClass="text-[#344E41]" 
-              />
-              
-              {/* 4. Golampi (Beige) */}
-              <ProjectCard 
-                title="Golampi" 
-                tech="PHP, ANTLR4" 
-                repoUrl="https://github.com/MarceJua/P1-F2-202010367" 
-                bgClass="bg-[#DAD7CD]" 
-                textClass="text-[#344E41]" 
-              />
-              
-              {/* 5. DriveTest-API (Dark Green) */}
-              <ProjectCard 
-                title="DriveTest-API" 
-                tech="JavaScript, Docker, Backend" 
-                repoUrl="https://github.com/MarceJua/DriveTest-API" 
                 bgClass="bg-[#344E41]" 
                 textClass="text-[#F2F2E2]" 
               />
 
-              {/* 6. Pizza Order App (Light Green) */}
+              <ProjectCard 
+                title="DriveTest-API" 
+                tech="JavaScript, Docker, Backend" 
+                repoUrl="https://github.com/MarceJua/DriveTest-API" 
+                bgClass="bg-[#A3B18A]" 
+                textClass="text-[#344E41]" 
+              />
+
+              {/* --- FILA 3: Verde Claro | Beige | Verde Oscuro --- */}
               <ProjectCard 
                 title="Pizza Order App" 
                 tech="React, TypeScript, TanStack Query & Vitest"
@@ -223,33 +229,22 @@ export default function Portfolio() {
                 bgClass="bg-[#A3B18A]" 
                 textClass="text-[#344E41]" 
               />
-              
-              {/* 7. DataCenter FIUSAC (Light Green) */}
+
               <ProjectCard 
-                title="DataCenter FIUSAC" 
-                tech="Python" 
-                repoUrl="https://github.com/supagc/GRUPO14-Proyecto1-DataCenterFIUSAC" 
-                bgClass="bg-[#A3B18A]" 
+                title="EXT2 Simulator" 
+                tech="Go" 
+                repoUrl="https://github.com/MarceJua/EXT2_File_System_Simulator" 
+                bgClass="bg-[#DAD7CD]" 
                 textClass="text-[#344E41]" 
               />
 
-              {/* 8. EXT2 Simulator (Beige) */}
-                <ProjectCard 
-                  title="EXT2 Simulator" 
-                  tech="Go" 
-                  repoUrl="https://github.com/MarceJua/EXT2_File_System_Simulator" 
-                  bgClass="bg-[#DAD7CD]" 
-                  textClass="text-[#344E41]" 
-                />
-
-              {/* 9. Sanitas Innova AI – Agente Corporativo RAG en Producción (Dark Green) */}
-                <ProjectCard 
-                  title="Sanitas Innova AI" 
-                  tech="Python, LangChain, ChromaDB, Docker & GCP"
-                  repoUrl="https://github.com/MarceJua/alura-agente-ia"
-                  bgClass="bg-[#344E41]" 
-                  textClass="text-[#F2F2E2]" 
-                />
+              <ProjectCard 
+                title="Golampi" 
+                tech="PHP, ANTLR4" 
+                repoUrl="https://github.com/MarceJua/P1-F2-202010367" 
+                bgClass="bg-[#344E41]" 
+                textClass="text-[#F2F2E2]" 
+              />
 
             </div>
           </div>
